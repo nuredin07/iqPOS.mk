@@ -1,0 +1,12 @@
+{
+  "name": "iqPOS – POS system for cafés, bars and restaurants",
+  "short_name": "iqPOS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07060f",
+  "theme_color": "#07060f",
+  "icons": [
+    { "src": "/iqpos-logo.png", "sizes": "256x256", "type": "image/png" },
+    { "src": "/favicon.png", "sizes": "64x64", "type": "image/png" }
+  ]
+}
