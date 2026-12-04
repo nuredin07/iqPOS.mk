@@ -15,9 +15,9 @@ export const BRAND = {
   name: 'iqPOS',
   company: 'GRAFIQ',
   // TODO: put your real contact details here
-  email: 'sales@iqpos.mk',
-  phone: '+389 70 000 000',
-  whatsapp: '38970000000', // digits only, used for the WhatsApp link
+  email: 'grafiqmk@gmail.com',
+  phone: '+389 75 686 205',
+  whatsapp: '38975686205', // digits only, used for the WhatsApp link
 }
 
 export const TRIAL_DAYS = 14
